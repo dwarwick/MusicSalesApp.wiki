@@ -11,3 +11,6 @@
 * _**feature/dynamic-page-titles**_
 
 > Creates dynamic page titles for song player and playlist player. This is {artist} - {song} - Streamtunes
+
+* _**feature/green-purple-scrollbars**_
+> Makes all scrollbars green and purple
