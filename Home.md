@@ -16,4 +16,4 @@
 > Makes all scrollbars green and purple
 
 * _**feature/app-version-setting**_
-Add admin ability to assign version number for app. Displays in nav menu below copyright
+> Add admin ability to assign version number for app. Displays in nav menu below copyright
