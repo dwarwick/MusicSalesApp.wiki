@@ -6,8 +6,8 @@
 
 * **_fix/playlist-bio-overlap-mobile_**
 
-* > Fixes bio and or persona info overlaps top of playlist tracks
+> Fixes bio and or persona info overlaps top of playlist tracks
 
-* **_feature/dynamic-page-titles _**
+* _**feature/dynamic-page-titles**_
 
-* > Creates dynamic page titles for song player and playlist player. This is {artist} - {song} - Streamtunes
+> Creates dynamic page titles for song player and playlist player. This is {artist} - {song} - Streamtunes
