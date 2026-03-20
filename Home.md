@@ -3,6 +3,7 @@
 ## Releases
 
 26.03.20.1
+
 **_fix/playlist-bio-overlap-mobile_**
 Fixes bio and or persona info overlaps top of playlist tracks
 
