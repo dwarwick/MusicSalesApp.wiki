@@ -3,6 +3,7 @@
 ## Releases
 
 26.03.27.1
+* 308 **_fix/shared-base-url-helper_**
 * 306 **_fix/tin-match-error-handling_**
 * 305 **_copilot/organize-components-and-pages_**
 * 302 **_feature/remove-supabase_**
