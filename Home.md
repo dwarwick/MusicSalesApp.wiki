@@ -3,6 +3,11 @@
 ## Releases
 
 26.03.27.1
+* 306 **_fix/tin-match-error-handling_**
+* 305 **_copilot/organize-components-and-pages_**
+* 302 **_feature/remove-supabase_**
+* 301 **_copilot/add-admin-log-view-page_**
+* 297 **_fix/dbcontext-threading-lifecycle_**
 
 
 26.03.20.1
