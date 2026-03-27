@@ -3,6 +3,7 @@
 ## Releases
 
 26.03.27.1
+* 309 **_feature/creator-popup-logout-redirect_**
 * 308 **_fix/shared-base-url-helper_**
 * 306 **_fix/tin-match-error-handling_**
 * 305 **_copilot/organize-components-and-pages_**
